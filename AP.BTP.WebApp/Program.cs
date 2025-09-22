@@ -1,6 +1,6 @@
-using AP.DemoProject.WebApp.Components;
+using AP.BTP.WebApp.Components;
 
-namespace AP.DemoProject.WebApp
+namespace AP.BTP.WebApp
 {
     public class Program
     {

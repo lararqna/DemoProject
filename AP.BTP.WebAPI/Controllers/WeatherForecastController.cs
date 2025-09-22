@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 
-namespace AP.DemoProject.WebAPI.Controllers
+namespace AP.BTP.WebAPI.Controllers
 {
     [ApiController]
     [Route("[controller]")]

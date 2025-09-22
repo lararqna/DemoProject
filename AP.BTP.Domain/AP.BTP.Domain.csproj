@@ -6,8 +6,4 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
-  <ItemGroup>
-    <ProjectReference Include="..\AP.DemoProject.Domain\AP.DemoProject.Domain.csproj" />
-  </ItemGroup>
-
 </Project>
